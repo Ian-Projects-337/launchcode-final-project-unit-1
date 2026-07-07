@@ -7,6 +7,7 @@ const DiceContainer = () => {
           <div key={num} className={`dice-box-${num}`}>
             <img
             src={`/images/dice/die-${num}.svg`}
+            id={num}
             // TESTING VALUES
             width={100}
             height={100}
