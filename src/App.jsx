@@ -1,11 +1,13 @@
 
 import './App.css'
+import "./components/DiceContainer.jsx"
+import DiceContainer from './components/DiceContainer.jsx'
 
 
 function App() {
   return(
     <>
-    <h1>Hello, LaunchCode!</h1>
+    <DiceContainer />
     </>
   )
 }
