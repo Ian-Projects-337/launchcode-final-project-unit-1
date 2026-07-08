@@ -1,17 +1,17 @@
 import { useState } from "react";
+import GenerateDice from "./GenerateDice";
 
 const SwitchDice = () => {
   const [revealed,setRevealed] = useState(false);
-
-  const dice = [1,2,3,4,5,6]
+  const [dice, setDice] = useState(GenerateDice);
 
   return(
     <>
     <section>
       <div className="dice-container">
         {
-          dice.map((num)=>(
-            <div key={num} className={`dice-box-${num}`}>
+          dice.map((num,index)=>(
+            <div key={index} className={`dice-box-${num}`}>
               <img
               src={
                 revealed
@@ -27,9 +27,14 @@ const SwitchDice = () => {
         }
       </div>
 
-      <button onClick={() => setRevealed(true)}>Roll</button>
+      <button onClick={function RollDice()  {
+        setDice(GenerateDice());
+        setRevealed(true);
+      }}>Roll</button>
     </section>
     </>
   )
 }
+
+
 export default SwitchDice
