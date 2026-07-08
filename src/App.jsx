@@ -1,11 +1,13 @@
 
 import './App.css'
+import SwitchDice from './components/SwitchDice'
+
 
 
 function App() {
-  return(
+  return (
     <>
-    <h1>Hello, LaunchCode!</h1>
+      <SwitchDice />
     </>
   )
 }
